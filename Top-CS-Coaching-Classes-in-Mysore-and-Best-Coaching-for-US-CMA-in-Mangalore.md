@@ -1,6 +1,6 @@
 If you're a commerce student looking for a good career path, two great choices are the CS (Company Secretary) course and the CMA USA (Certified Management Accountant) course. Both have strong career opportunities and good salaries. If you are searching for [CS Coaching Classes in Mysore](https://www.greaterknack.com/cs-coaching-classes/) or the Best Coaching for US CMA in Mangalore, this article is for you.
 
-**CS Coaching Classes in Mysore**
+CS Coaching Classes in Mysore
 The Company Secretary (CS) course is for students who want to work in corporate law, compliance, and company management. It is managed by ICSI and has three stages – CSEET, Executive, and Professional.
 
 **Why choose CS Coaching Classes in Mysore?**
